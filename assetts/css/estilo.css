@@ -1,0 +1,40 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    margin: 0;
+}
+.topo{
+    background-color:mediumvioletred;
+    padding: 5px;
+    text-align:center;
+}
+.topo h1{
+    color: white; font-style: oblique;
+}
+.menu{
+    background-color:rgba(92, 13, 50, 0.925);
+    overflow: hidden;
+}
+.menu a {
+    color: white;
+    text-decoration: none;
+    float:left;
+    padding: 12px 14px;
+    display: block;
+}
+.coluna{
+    float: left;
+    width: 30;
+    padding: 60px;
+}
+.coluna-2{
+    float: left;
+    width: 30;
+    padding: 60px;
+}
+.coluna-3{
+    float:left;
+    width: 30;
+    padding: 60px;
+}
