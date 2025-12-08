@@ -3,14 +3,23 @@
 }
 body{
     margin: 0;
+    background-color: palevioletred;
 }
-.topo{
+header{
     background-color:mediumvioletred;
     padding: 5px;
-    text-align:center;
+    display: flex;           
+    align-items: center;     
+    justify-content: center; 
+    gap: 10px; 
 }
-.topo h1{
-    color: white; font-style: oblique;
+.logo {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+}
+header h1{
+    color: white; font-style: oblique; margin: 0px;
 }
 .menu{
     background-color:rgba(92, 13, 50, 0.925);

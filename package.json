@@ -1,0 +1,27 @@
+{
+  "name": "vs-confeccao",
+  "version": "1.0.0",
+  "description": "um site dedicado a divulgação de produtos da micro empresa vs confecções",
+  "keywords": [
+    "Roupas",
+    "Intimas",
+    "Vendas",
+    "Confeccoes",
+    "Confeccao"
+  ],
+  "homepage": "https://github.com/ArlensonLorran/VS-Confeccoes#readme",
+  "bugs": {
+    "url": "https://github.com/ArlensonLorran/VS-Confeccoes/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ArlensonLorran/VS-Confeccoes.git"
+  },
+  "license": "ISC",
+  "author": "Arlenson Lorran",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
