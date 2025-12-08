@@ -1,2 +1,2 @@
-# VSConfeccao
-Um site dedicado a uma empresa de confeccao de roupas
+# VS Confecções
+Esse repósitorio é dedicado a uma empresa de confeção de roupas intimas
