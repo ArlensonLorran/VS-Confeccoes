@@ -1,49 +1,104 @@
-*{
-    box-sizing: border-box;
-}
-body{
-    margin: 0;
-    background-color: palevioletred;
-}
-header{
-    background-color:mediumvioletred;
-    padding: 5px;
-    display: flex;           
-    align-items: center;     
-    justify-content: center; 
-    gap: 10px; 
-}
+/* ----- LOGO ----- */
 .logo {
-    width: 80px;
-    height: 80px;
-    object-fit: contain;
+    width: 120px;
+    height: auto;
 }
-header h1{
-    color: white; font-style: oblique; margin: 0px;
+
+/* ----- CORES DO TEMA ----- */
+:root {
+    --vs-primary: #c2185b;      /* rosa escuro */
+    --vs-secondary: #880e4f;    /* roxo vinho */
+    --vs-light: #fce4ec;        /* rosinha claro */
+    --vs-dark: #4a0e2e;         /* vinho escuro */
 }
-.menu{
-    background-color:rgba(92, 13, 50, 0.925);
-    overflow: hidden;
-}
-.menu a {
+
+/* ----- HEADER ----- */
+header {
+    background-color: var(--vs-secondary);
     color: white;
+    border-bottom: 4px solid var(--vs-secondary);
+}
+
+header a{
     text-decoration: none;
-    float:left;
-    padding: 12px 14px;
-    display: block;
+    color: white;
 }
-.coluna{
-    float: left;
-    width: 30;
-    padding: 60px;
+/* ----- TÍTULO DO HEADER ----- */
+header h1 {
+    font-style: italic;
+    font-weight: bold;
+    letter-spacing: 1px;
 }
-.coluna-2{
-    float: left;
-    width: 30;
-    padding: 60px;
+
+/* ----- NAVBAR ----- */
+.navbar {
+    background: var(--vs-dark) !important;
 }
-.coluna-3{
-    float:left;
-    width: 30;
-    padding: 60px;
+
+.navbar-brand {
+    font-weight: bold;
+    color: var(--vs-light) !important;
+}
+
+.nav-link {
+    color: #ffd7e2 !important;
+    font-weight: 500;
+}
+
+.nav-link:hover {
+    color: white !important;
+    text-decoration: underline;
+}
+
+/* ----- CARDS ----- */
+.card {
+    border-radius: 12px;
+    border: none;
+    background: white;
+    transition: 0.23s;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(194, 24, 91, 0.25);
+}
+
+.card-title {
+    color: var(--vs-secondary);
+}
+
+/* ----- CONTEÚDO ----- */
+body {
+    background: var(--vs-light);
+}
+
+/* ----- TEXTOS ----- */
+h2, h3 {
+    color: var(--vs-primary);
+    font-weight: bold;
+}
+
+/* ----- LINKS GERAIS ----- */
+a {
+    color: var(--vs-primary);
+}
+
+/* ----- BOTÕES CUSTOM ----- */
+.btn-vs {
+    background: var(--vs-primary);
+    color: white;
+    border-radius: 8px;
+    border: none;
+    padding: 10px 20px;
+    transition: 0.2s;
+}
+
+.btn-vs:hover {
+    background: var(--vs-secondary);
+    color: white;
+}
+
+/* ----- ESPAÇAMENTO PADRÃO ----- */
+.section-spacing {
+    padding: 25px 0;
 }

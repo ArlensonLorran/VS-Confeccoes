@@ -1,2 +1,2 @@
 # VS Confecções
-Esse repósitorio é dedicado a uma empresa de confeção de roupas intimas
+Este é um site dedicado a uma empresa de vendas de confecções de roupas intimas femininas
