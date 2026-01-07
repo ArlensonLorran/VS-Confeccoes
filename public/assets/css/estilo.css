@@ -1,0 +1,104 @@
+/* ----- LOGO ----- */
+.logo {
+    width: 120px;
+    height: auto;
+}
+
+/* ----- CORES DO TEMA ----- */
+:root {
+    --vs-primary: #c2185b;      /* rosa escuro */
+    --vs-secondary: #880e4f;    /* roxo vinho */
+    --vs-light: #fce4ec;        /* rosinha claro */
+    --vs-dark: #4a0e2e;         /* vinho escuro */
+}
+
+/* ----- HEADER ----- */
+header {
+    background-color: var(--vs-secondary);
+    color: white;
+    border-bottom: 4px solid var(--vs-secondary);
+}
+
+header a{
+    text-decoration: none;
+    color: white;
+}
+/* ----- TÍTULO DO HEADER ----- */
+header h1 {
+    font-style: italic;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+/* ----- NAVBAR ----- */
+.navbar {
+    background: var(--vs-dark) !important;
+}
+
+.navbar-brand {
+    font-weight: bold;
+    color: var(--vs-light) !important;
+}
+
+.nav-link {
+    color: #ffd7e2 !important;
+    font-weight: 500;
+}
+
+.nav-link:hover {
+    color: white !important;
+    text-decoration: underline;
+}
+
+/* ----- CARDS ----- */
+.card {
+    border-radius: 12px;
+    border: none;
+    background: white;
+    transition: 0.23s;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(194, 24, 91, 0.25);
+}
+
+.card-title {
+    color: var(--vs-secondary);
+}
+
+/* ----- CONTEÚDO ----- */
+body {
+    background: var(--vs-light);
+}
+
+/* ----- TEXTOS ----- */
+h2, h3 {
+    color: var(--vs-primary);
+    font-weight: bold;
+}
+
+/* ----- LINKS GERAIS ----- */
+a {
+    color: var(--vs-primary);
+}
+
+/* ----- BOTÕES CUSTOM ----- */
+.btn-vs {
+    background: var(--vs-dark);
+    color: white;
+    border-radius: 8px;
+    border: none;
+    padding: 10px 20px;
+    transition: 0.2s;
+}
+
+.btn-vs:hover {
+    background: var(--vs-secondary);
+    color: white;
+}
+
+/* ----- ESPAÇAMENTO PADRÃO ----- */
+.section-spacing {
+    padding: 25px 0;
+}
