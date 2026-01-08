@@ -9,17 +9,28 @@
     </section>
 
      <!-- Produtos -->
-    <div class="col-6 col-md-4 col-lg-3">
-        <div class="card h-100 border-0 shadow-sm text-center">
-            <a href="/product">
-                <img src="/assets/img/produto1.png" class="card-img-top" alt="BabyDoll vermelho infantil">
-            </a>
-            <div class="card-body">
-                <h5 class="card-title h6">Conjunto BabyDoll infantil</h5>
-                <a href="/product" class="text-decoration-none text-dark">
-                    <p class="card-text text-muted small">Ver detalhes</p>
-                </a>
-            </div>
+    <div class="container my-5">
+        <div class="row g-4">
+            <% if (produtos.length > 0) { %>
+                <% produtos.forEach(function(produto) { %>
+                    <div class="col-6 col-md-4 col-lg-3">
+                        <div class="card h-100 border-0 shadow-sm text-center">
+                            <a href="/product/<%= produto._id %>">
+                                <img src="<%= produto.imagem %>" class="card-img-top" alt="<%= produto.nome %>">
+                            </a>
+                            <div class="card-body">
+                                <h5 class="card-title h6"><%= produto.nome %></h5>
+                                <p class="text-primary fw-bold">R$ <%= produto.preco %></p>
+                                <a href="/product/<%= produto._id %>" class="text-decoration-none text-dark">
+                                    <p class="card-text text-muted small">Ver detalhes</p>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                <% }); %>
+            <% } else { %>
+                <p class="text-center">Nenhum produto encontrado no banco de dados.</p>
+            <% } %>
         </div>
     </div>
 <%- include('partials/footer') %>

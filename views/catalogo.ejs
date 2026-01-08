@@ -1,17 +1,49 @@
 <%- include('partials/header') %>
-<!-- Produtos -->
-    <div class="container my-5" id="produtos">
-        <h3 class="text-center mb-4">Nossas Peças</h3>
-        <div class="row g-4">
-            <div class="col-6 col-md-4 col-lg-3">
-                <div class="card h-100 border-0 shadow-sm text-center">
-                    <img src="/assets/img/produto1.png" class="card-img-top" alt="BabyDoll vermelho infantil">
-                    <div class="card-body">
-                        <h5 class="card-title h6">Conjunto BabyDoll infantil</h5>
-                        <p class="card-text text-muted small"></p>
+
+<div class="container my-5">
+    <% if (typeof logado !== 'undefined' && logado) { %>
+        <div class="d-flex justify-content-end mb-4">
+            <a href="/add/" class="btn btn-success">
+                <i class="bi bi-plus-circle"></i> Adicionar Novo Produto
+            </a>
+            <a href="/login/logout" class="btn btn-outline-danger ms-2">Sair</a>
+        </div>
+    <% } %>
+
+    <div class="row g-4">
+        <% if (produtos.length > 0) { %>
+            <% produtos.forEach(function(produto) { %>
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="card h-100 border-0 shadow-sm text-center">
+                        <a href="/product/<%= produto._id %>">
+                            <img src="<%= produto.imagem %>" class="card-img-top" alt="<%= produto.nome %>">
+                        </a>
+                        <div class="card-body">
+                            <h5 class="card-title h6"><%= produto.nome %></h5>
+                            <p class="text-primary fw-bold">R$ <%= produto.preco %></p>
+                            
+                            <a href="/product/<%= produto._id %>" class="text-decoration-none text-dark">
+                                <p class="card-text text-muted small">Ver detalhes</p>
+                            </a>
+
+                            <% if (typeof logado !== 'undefined' && logado) { %>
+                                <div class="mt-3 pt-3 border-top">
+                                    <a href="/edit/<%= produto._id %>" class="btn btn-sm btn-outline-primary">Editar</a>
+                                    <a href="/delete/<%= produto._id %>" 
+                                        class="btn btn-sm btn-outline-danger" 
+                                        onclick="return confirm('Tem certeza que deseja excluir o produto: <%= produto.nome %>?')">
+                                        Excluir
+                                    </a>
+                                </div>
+                            <% } %>
+                        </div>
                     </div>
                 </div>
-            </div>
-        </div>
+            <% }); %>
+        <% } else { %>
+            <p class="text-center">Nenhum produto encontrado.</p>
+        <% } %>
     </div>
+</div>
+
 <%- include('partials/footer') %>
